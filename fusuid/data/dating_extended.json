@@ -1,0 +1,16 @@
+{
+ "T": 0.65,
+ "c": 16.0,
+ "beta": 0.5,
+ "eta": 0.05,
+ "chosen_on": {
+  "T": 0.65,
+  "weights": "count|16",
+  "beta": 0.5,
+  "eta": 0.05,
+  "n_images": 2514,
+  "n_with_horizon": 700,
+  "n_beds": 75,
+  "n_beds_2": 83
+ }
+}

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use FusuID, please cite the paper below (in preparation)."
+title: "FusuID"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Du
+    given-names: Ningfeng
+  - family-names: Zhou
+    given-names: Changhao
+  - family-names: Zhang
+    given-names: Yongli
+  - family-names: Gong
+    given-names: Enpu
+  - family-names: Lai
+    given-names: Guanming
+  - family-names: Huang
+    given-names: Wentao
+preferred-citation:
+  type: article
+  title: "Outline-restricted vision transformer and probabilistic stage inference for identifying and dating fusulinids in thin sections"
+  authors:
+    - family-names: Du
+      given-names: Ningfeng
+    - family-names: Zhou
+      given-names: Changhao
+    - family-names: Zhang
+      given-names: Yongli
+    - family-names: Gong
+      given-names: Enpu
+    - family-names: Lai
+      given-names: Guanming
+    - family-names: Huang
+      given-names: Wentao
+  status: preprint
+  notes: "In preparation."

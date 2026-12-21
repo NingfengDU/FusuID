@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fusuid"
+version = "1.0.0"
+description = "Genus identification and stratigraphic age assignment of fusulinids from axial thin-section images"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "numpy>=1.24",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+fusuid = "fusuid.cli:main"
+
+[tool.setuptools]
+packages = ["fusuid"]
+
+[tool.pytest.ini_options]
+# run only the tests in tests/; pytest must not collect the scripts in paper_scripts/
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+fusuid = ["data/*.csv", "data/*.json"]

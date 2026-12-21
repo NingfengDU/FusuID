@@ -1,0 +1,6 @@
+# Versions with which the released results were produced and checked (Windows 11, Python 3.12.10).
+# Other recent versions should work; install PyTorch for your platform from https://pytorch.org/get-started/locally/
+torch==2.10.0
+torchvision==0.25.0
+numpy==2.3.5
+pillow==11.3.0
