@@ -1,0 +1,26 @@
+# model weights are distributed separately (see weights/README.md)
+weights/*.pt
+weights/*.pth
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+fusuid_outlines.json
+*.tmp
+
+# working folders of the paper scripts (library images, models, predictions; not distributed)
+work/
+library/
+ofm/
+turkey/
+matrix_panels/
+matrix_patches/
+torchinductor_*/
